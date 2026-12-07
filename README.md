@@ -6,27 +6,18 @@ A collection of **problem-solving exercises** and **algorithm implementations** 
 ## Folders
 ```
 PS/
-├── platforms/
-│   ├── codeforces/
-│   ├── leetcode/
-│   └── codewars/
+├── DSA/
+│
+├──Codeforces/
+│
+├──Codewars/
 │
 ├── CP/
 │   └── Junior Training Sheet - Div_2/
-│       ├── A/
-│       ├── B/
-│       ├── C1/
-│       ├── C2/
-│       ├── D1/
-│       ├── D2/
-│       └── D3/
 │
 ├── oop/
-│   └── Sheet_1/
 │
-├── topics/
-│   ├── recursion/
-│   └── dp/
+├──DB/
 │
 └── README.md
 ```
